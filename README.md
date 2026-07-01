@@ -1,6 +1,6 @@
 # Jade
 
-**Jade** is an online, card-driven race game (Ludo / Pachisi family) for 2–5
+**Jade** is an online, card-driven race game (Ludo / Pachisi family) for 3–5
 players. Create a room and invite friends over a shared code, or play solo
 against AI bots — all in the browser, no download.
 
