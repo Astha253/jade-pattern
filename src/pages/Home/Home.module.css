@@ -1,0 +1,186 @@
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  padding-block: clamp(48px, 9vw, 104px);
+  overflow: hidden;
+}
+
+.heroGlow {
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 720px;
+  height: 480px;
+  background: radial-gradient(
+    closest-side,
+    rgba(52, 211, 153, 0.18),
+    transparent
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+
+.heroInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 22px;
+}
+
+.heroLogo {
+  width: clamp(96px, 16vw, 132px);
+  height: clamp(96px, 16vw, 132px);
+  border-radius: 50%;
+  overflow: hidden;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 1px var(--border-strong), var(--shadow-jade);
+}
+
+.heroLogo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.32);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border: 1px solid var(--border-strong);
+  background: var(--jade-soft);
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--jade);
+}
+
+.title {
+  font-size: clamp(2.6rem, 7vw, 4.75rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(180deg, var(--text), #9fb8ac);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.title em {
+  font-style: normal;
+  background: linear-gradient(180deg, var(--jade), var(--jade-deep));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tagline {
+  font-size: clamp(1.05rem, 2.4vw, 1.4rem);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.lead {
+  max-width: 560px;
+  color: var(--text-muted);
+  font-size: 1.02rem;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.metaRow {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+  color: var(--text-faint);
+  font-size: 0.88rem;
+}
+
+.metaRow strong {
+  color: var(--text);
+}
+
+/* ---------- Join form (inside modal) ---------- */
+.joinForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.joinActions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* ---------- How to play ---------- */
+.section {
+  padding-block: clamp(40px, 6vw, 72px);
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.sectionHead {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.sectionTitle {
+  font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+}
+
+.sectionSub {
+  margin-top: 8px;
+  color: var(--text-muted);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.step {
+  height: 100%;
+}
+
+.stepNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background: var(--jade-soft);
+  color: var(--jade);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.stepTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.stepBody {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+@media (max-width: 760px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,43 @@
+.wrap {
+  min-height: calc(100vh - var(--header-h) - 220px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 64px;
+}
+
+.inner {
+  text-align: center;
+  max-width: 520px;
+}
+
+.eyebrow {
+  color: var(--jade);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-top: 10px;
+}
+
+.body {
+  margin-top: 14px;
+  color: var(--text-muted);
+}
+
+.code {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", monospace;
+  color: var(--text);
+}
+
+.actions {
+  margin-top: 26px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

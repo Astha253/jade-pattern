@@ -1,0 +1,79 @@
+.hand {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  position: relative;
+  width: 84px;
+  height: 116px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: linear-gradient(160deg, var(--surface-3), var(--surface-2));
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: not-allowed;
+  font-family: inherit;
+  transition: transform var(--t) var(--ease), box-shadow var(--t) var(--ease),
+    border-color var(--t) var(--ease);
+}
+
+.card:disabled {
+  opacity: 0.55;
+}
+
+.playable {
+  cursor: pointer;
+  opacity: 1;
+  border-color: var(--jade);
+  box-shadow: var(--shadow-jade);
+}
+
+.playable:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 34px rgba(16, 185, 129, 0.4);
+}
+
+.playable:active {
+  transform: translateY(-2px);
+}
+
+.value {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--jade);
+}
+
+.pips {
+  display: flex;
+  gap: 5px;
+}
+
+.pip {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--jade);
+  opacity: 0.85;
+}
+
+.caption {
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.empty {
+  text-align: center;
+  color: var(--text-muted);
+  font-weight: 600;
+}

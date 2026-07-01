@@ -1,0 +1,46 @@
+/* Design tokens. Dark theme by default, anchored on a jade/green accent. */
+:root {
+  /* Surfaces */
+  --bg: #0a0e0d;
+  --surface: #111817;
+  --surface-2: #18211f;
+  --surface-3: #1f2a27;
+  --border: #243029;
+  --border-strong: #324239;
+
+  /* Text */
+  --text: #e8f1ec;
+  --text-muted: #93a59c;
+  --text-faint: #647069;
+
+  /* Jade accent */
+  --jade: #34d399;
+  --jade-strong: #10b981;
+  --jade-deep: #059669;
+  --jade-soft: rgba(52, 211, 153, 0.12);
+  --jade-softer: rgba(52, 211, 153, 0.06);
+  --on-jade: #04211a;
+
+  /* Feedback */
+  --danger: #f87171;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-jade: 0 8px 30px rgba(16, 185, 129, 0.25);
+
+  /* Layout */
+  --container: 1120px;
+  --header-h: 64px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 120ms;
+  --t: 180ms;
+}

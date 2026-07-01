@@ -1,0 +1,86 @@
+.board {
+  width: 100%;
+  height: auto;
+  max-width: 520px;
+  display: block;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.track {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 2;
+  opacity: 0.7;
+}
+
+.tile {
+  fill: var(--surface-2);
+  stroke: var(--border-strong);
+  stroke-width: 1.5;
+}
+
+.startTile {
+  fill: var(--surface-3);
+  stroke-width: 2.5;
+}
+
+.startGlow {
+  fill: none;
+  stroke-width: 1;
+  opacity: 0.35;
+}
+
+/* Each piece animates from its old tile to its new one. */
+.piece {
+  transition: transform 320ms var(--ease);
+}
+
+.token {
+  stroke: rgba(0, 0, 0, 0.4);
+  stroke-width: 1.5;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5));
+}
+
+.initial {
+  fill: var(--on-jade);
+  font-size: 9px;
+  font-weight: 800;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  pointer-events: none;
+  user-select: none;
+}
+
+.turnRing {
+  fill: none;
+  stroke-width: 2;
+  opacity: 0.9;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+.youMark {
+  fill: var(--text);
+  opacity: 0.9;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .piece {
+    transition: none;
+  }
+  .turnRing {
+    animation: none;
+  }
+}

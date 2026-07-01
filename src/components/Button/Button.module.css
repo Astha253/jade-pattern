@@ -1,0 +1,93 @@
+.btn {
+  --btn-bg: var(--surface-2);
+  --btn-fg: var(--text);
+  --btn-border: var(--border-strong);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--btn-border);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  border-radius: var(--radius);
+  padding: 0 18px;
+  height: 44px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    transform var(--t-fast) var(--ease),
+    background var(--t) var(--ease),
+    border-color var(--t) var(--ease),
+    box-shadow var(--t) var(--ease),
+    opacity var(--t) var(--ease);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* Sizes */
+.sm {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 0.875rem;
+}
+
+.lg {
+  height: 52px;
+  padding: 0 26px;
+  font-size: 1.05rem;
+}
+
+/* Variants */
+.primary {
+  --btn-bg: var(--jade);
+  --btn-fg: var(--on-jade);
+  --btn-border: transparent;
+  background: linear-gradient(180deg, var(--jade), var(--jade-strong));
+  box-shadow: var(--shadow-jade);
+}
+
+.primary:hover {
+  box-shadow: 0 10px 34px rgba(16, 185, 129, 0.35);
+}
+
+.secondary {
+  --btn-bg: var(--surface-2);
+  --btn-fg: var(--text);
+  --btn-border: var(--border-strong);
+}
+
+.secondary:hover {
+  border-color: var(--jade);
+  background: var(--surface-3);
+}
+
+.ghost {
+  --btn-bg: transparent;
+  --btn-fg: var(--text-muted);
+  --btn-border: transparent;
+}
+
+.ghost:hover {
+  --btn-fg: var(--text);
+  background: var(--jade-soft);
+}
