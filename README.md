@@ -1,8 +1,7 @@
-# Jade
+# Jade pattern
 
-**Jade** is an online, card-driven race game (Ludo / Pachisi family) for 3–5
-players. Create a room and invite friends over a shared code, or play solo
-against AI bots — all in the browser, no download.
+**Jade pattern** is the online version the original board game, it is a card-driven race game (inspired from mandarin colour palette and cultural significance) for 3–5 players. 
+Create a room and invite friends over a shared code, or play solo against AI bots — all in the browser, no download.
 
 Each player owns one jade piece that starts on its colour's tile. On your turn
 you play a card from a hand of three to advance 1 or 2 tiles around the ring.
